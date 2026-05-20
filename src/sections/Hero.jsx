@@ -40,7 +40,7 @@ const Hero = () => {
           viewport={{ once: true, amount: 0.25 }}
         >
           <motion.h1 variants={textVariant(0.1)} className="text-white font-black lg:text-[70px] sm:text-[50px] xs:text-[40px] text-[30px] lg:leading-[90px] mt-2">
-            Hi, I'm <span className="text-gradient"><TypewriterText text="Prinsi Patel" /></span>
+            Hi, I'm <span className="text-gradient"><TypewriterText text=" Prinsi Patel" /></span>
           </motion.h1>
           <motion.h2 variants={textVariant(0.2)} className="text-[#dfd9ff] font-medium lg:text-[30px] sm:text-[26px] xs:text-[20px] text-[16px] lg:leading-[40px] mt-2">
             Full Stack/ Ml Devloper
